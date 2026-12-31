@@ -259,7 +259,7 @@ jobs:
 
       - name: Publish skillful-bin to AUR
         if: env.AUR_SSH_PRIVATE_KEY != ''
-        uses: KSXGitHub/github-actions-deploy-aur@v4.1.3
+        uses: KSXGitHub/github-actions-deploy-aur@v4.2.0
         with:
           pkgname: skillful-bin
           pkgbuild: .aur/PKGBUILD
